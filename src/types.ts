@@ -34,9 +34,3 @@ export interface OccasionMoment {
   featuredCreationTitle: string;
   image: ImageAsset;
 }
-
-export interface StudioValue {
-  number: string;
-  title: string;
-  description: string;
-}
